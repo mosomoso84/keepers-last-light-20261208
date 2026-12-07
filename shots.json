@@ -1,0 +1,10 @@
+{
+  "title": "The Keeper's Last Light",
+  "game": "game/index.html",
+  "shots": [
+    { "file": "1-cover.jpg", "url": "?shot=cover&seed=1" },
+    { "file": "2-hint.jpg", "url": "?shot=hint&seed=1" },
+    { "file": "3-gull.jpg", "url": "?shot=gull&seed=1" },
+    { "file": "4-fire.jpg", "url": "?shot=fire&seed=1" }
+  ]
+}

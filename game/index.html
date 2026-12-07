@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Keeper's Last Light</title>
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; background: #05070C; overflow: hidden; }
+  #stage {
+    position: absolute; inset: 0; margin: auto;
+    width: 100vw; height: calc(100vw * 540 / 960);
+    max-height: 100vh; max-width: calc(100vh * 960 / 540);
+    cursor: none; display: block; background: #05070C;
+  }
+</style>
+</head>
+<body>
+<canvas id="stage" width="960" height="540"></canvas>
+<script>window.__errs = []; window.addEventListener('error', function (e) { window.__errs.push(String(e.message)); });</script>
+<script src="src/01_study_config.js"></script>
+<script src="src/02_puzzle_state.js"></script>
+<script src="src/03_study_hotspots.js"></script>
+<script src="src/04_render_room.js"></script>
+<script src="src/05_render_lighting.js"></script>
+<script src="src/06_render_keeper.js"></script>
+<script src="src/07_inventory_bar.js"></script>
+<script src="src/08_dialogue_box.js"></script>
+<script src="src/09_shot_director.js"></script>
+<script src="src/10_game_main.js"></script>
+<script>bootstrapLighthouseStudy();</script>
+</body>
+</html>
