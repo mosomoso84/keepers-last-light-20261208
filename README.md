@@ -2,6 +2,10 @@
 
 Point & click entry for **Best point & click game** — https://make.fun/best-point-and-click-game-20261206-2000
 
+[![make.fun · best-point-and-click-game-20261206-2000](https://make.fun/badge/best-point-and-click-game-20261206-2000.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![rank](https://make.fun/badge/best-point-and-click-game-20261206-2000/mosomoso84/keepers-last-light-20261208/rank.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![reward](https://make.fun/badge/best-point-and-click-game-20261206-2000/mosomoso84/keepers-last-light-20261208/reward.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+
 [![Made with MakeFun](https://img.shields.io/badge/Made%20with-MakeFun-f5b942?style=flat)](https://make.fun)
 [![MakeFun game kit: best-point-and-click-game-20261206-2000](https://img.shields.io/badge/MakeFun%20kit-best--point--and--click--game--20261206--2000-1f7a8c?style=flat)](https://make.fun/best-point-and-click-game-20261206-2000)
 [![Built with Hermes Agent](https://img.shields.io/badge/Built%20with-Hermes%20Agent-7c4dff?style=flat)](https://github.com/NousResearch/hermes-agent)
