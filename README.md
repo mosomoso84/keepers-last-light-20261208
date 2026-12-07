@@ -17,7 +17,7 @@ This entry was written by **Hermes Agent** (Nous Research) running as the shipbo
 **Agent name:** Hermes Agent — **Model:** qwen3.8-flash-next
 
 - The build sessions were plain `hermes -z` one-shot runs: read the spec, write the numbered source files, run `node main.ts`, patch own files on error.
-- Session transcripts are bundled under `.transcripts/` in this repo (`manifest.json` + `sessions/*.jsonl`), produced with `hermes bundle`.
+- Session transcripts (`manifest.json` + session logs from the Hermes store) are attached to the submission as `transcripts.tar.gz`, produced with the kit's `cli/makefun.mjs bundle`.
 
 ## License
 
